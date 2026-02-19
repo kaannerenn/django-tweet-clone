@@ -1,0 +1,10 @@
+.tweetform{
+    border: 8px solid  black;
+    padding-top: 100px;
+}
+.tweetmessage{
+    border: 8px solid black;
+    width: 200x;
+    height: 50px;
+    padding: 10px;
+}
